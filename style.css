@@ -1,0 +1,1203 @@
+/* ==========================================
+   HAPPY BIRTHDAY ANJALI ❤️
+   style.css (Part 1)
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+html{
+    overflow-x:hidden;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#02030d;
+
+    color:white;
+
+    overflow-x:hidden;
+
+    min-height:100vh;
+
+    position:relative;
+
+}
+
+/* Animated Galaxy Background */
+
+body::before{
+
+content:"";
+
+position:fixed;
+
+left:0;
+
+top:0;
+
+width:100%;
+
+height:100%;
+
+background:
+
+radial-gradient(circle at 20% 20%, rgba(120,0,255,.35), transparent 35%),
+
+radial-gradient(circle at 80% 30%, rgba(0,150,255,.25), transparent 40%),
+
+radial-gradient(circle at 60% 80%, rgba(255,0,150,.18), transparent 40%),
+
+linear-gradient(#050816,#010205);
+
+z-index:-5;
+
+animation:galaxyMove 20s ease-in-out infinite alternate;
+
+}
+
+@keyframes galaxyMove{
+
+0%{
+
+transform:scale(1);
+
+}
+
+100%{
+
+transform:scale(1.15);
+
+}
+
+}
+
+/* Star Layers */
+
+#stars,
+
+#stars2,
+
+#stars3{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+pointer-events:none;
+
+}
+
+#stars{
+
+background-image:
+
+radial-gradient(white 1px,transparent 1px);
+
+background-size:60px 60px;
+
+opacity:.6;
+
+animation:moveStars 120s linear infinite;
+
+}
+
+#stars2{
+
+background-image:
+
+radial-gradient(#b7d8ff 1.5px,transparent 1.5px);
+
+background-size:120px 120px;
+
+opacity:.45;
+
+animation:moveStars 200s linear infinite reverse;
+
+}
+
+#stars3{
+
+background-image:
+
+radial-gradient(#fff 2px,transparent 2px);
+
+background-size:180px 180px;
+
+opacity:.25;
+
+animation:twinkle 3s infinite alternate;
+
+}
+
+@keyframes moveStars{
+
+from{
+
+transform:translateY(0);
+
+}
+
+to{
+
+transform:translateY(-500px);
+
+}
+
+}
+
+@keyframes twinkle{
+
+0%{
+
+opacity:.2;
+
+}
+
+100%{
+
+opacity:.8;
+
+}
+
+}
+
+/* Shooting Star */
+
+#shooting-star{
+
+position:fixed;
+
+top:10%;
+
+left:-20%;
+
+width:180px;
+
+height:2px;
+
+background:linear-gradient(to right,#fff,transparent);
+
+box-shadow:0 0 15px white;
+
+transform:rotate(-20deg);
+
+animation:shoot 8s linear infinite;
+
+opacity:.8;
+
+}
+
+@keyframes shoot{
+
+0%{
+
+transform:translate(-300px,-100px) rotate(-20deg);
+
+opacity:0;
+
+}
+
+10%{
+
+opacity:1;
+
+}
+
+35%{
+
+transform:translate(1600px,700px) rotate(-20deg);
+
+opacity:0;
+
+}
+
+100%{
+
+opacity:0;
+
+}
+
+}
+
+/* Sections */
+
+section{
+
+width:100%;
+
+min-height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+padding:40px;
+
+transition:1s;
+
+}
+
+.hidden{
+
+display:none;
+
+}
+
+/* Glass Card */
+
+.glass{
+
+width:min(900px,92%);
+
+padding:50px;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(16px);
+
+border:1px solid rgba(255,255,255,.15);
+
+border-radius:28px;
+
+box-shadow:
+
+0 0 40px rgba(130,80,255,.25),
+
+0 0 80px rgba(0,180,255,.12);
+
+text-align:center;
+
+animation:fadeUp 1.3s;
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(60px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* Titles */
+
+.title{
+
+font-size:3rem;
+
+font-family:'Great Vibes',cursive;
+
+margin-bottom:25px;
+
+color:#ffd8ff;
+
+text-shadow:
+
+0 0 12px #ff8efb,
+
+0 0 30px #d85dff;
+
+}
+
+.note{
+
+font-size:1.2rem;
+
+line-height:2;
+
+color:#ececec;
+
+}
+
+/* Buttons */
+
+button{
+
+margin-top:35px;
+
+padding:15px 42px;
+
+border:none;
+
+border-radius:50px;
+
+font-size:1rem;
+
+cursor:pointer;
+
+font-weight:600;
+
+background:linear-gradient(135deg,#7b2cff,#00bfff);
+
+color:white;
+
+transition:.35s;
+
+box-shadow:
+
+0 0 20px rgba(0,191,255,.4),
+
+0 0 35px rgba(123,44,255,.45);
+
+}
+
+button:hover{
+
+transform:translateY(-4px) scale(1.05);
+
+box-shadow:
+
+0 0 35px rgba(255,255,255,.6),
+
+0 0 60px rgba(128,0,255,.7);
+
+}  
+/* ==========================================
+   style.css (Part 2)
+========================================== */
+
+/* Birthday Section */
+
+.birthdayTitle{
+
+font-size:4rem;
+
+font-family:'Great Vibes',cursive;
+
+color:#ffd700;
+
+text-shadow:
+
+0 0 15px gold,
+
+0 0 35px orange,
+
+0 0 60px #ff00ff;
+
+animation:floatTitle 3s ease-in-out infinite;
+
+}
+
+.nameGlow{
+
+margin-top:20px;
+
+font-size:5rem;
+
+font-family:'Great Vibes',cursive;
+
+color:white;
+
+text-shadow:
+
+0 0 12px #fff,
+
+0 0 25px #9d4dff,
+
+0 0 50px #4cc9ff,
+
+0 0 80px #ff66cc;
+
+animation:glowName 2s infinite alternate;
+
+}
+
+@keyframes glowName{
+
+from{
+
+text-shadow:
+
+0 0 15px white,
+
+0 0 30px violet,
+
+0 0 60px cyan;
+
+}
+
+to{
+
+text-shadow:
+
+0 0 25px white,
+
+0 0 50px hotpink,
+
+0 0 90px cyan;
+
+}
+
+}
+
+@keyframes floatTitle{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-12px);
+
+}
+
+}
+
+.typing{
+
+margin-top:40px;
+
+font-size:1.25rem;
+
+line-height:2;
+
+max-width:900px;
+
+color:#f4f4f4;
+
+}
+
+/* Cards */
+
+.cards{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+
+gap:30px;
+
+margin-top:50px;
+
+}
+
+.card{
+
+padding:35px;
+
+background:rgba(255,255,255,.07);
+
+border-radius:25px;
+
+backdrop-filter:blur(15px);
+
+border:1px solid rgba(255,255,255,.12);
+
+transition:.45s;
+
+box-shadow:
+
+0 0 25px rgba(255,255,255,.08);
+
+}
+
+.card:hover{
+
+transform:translateY(-15px) scale(1.05);
+
+box-shadow:
+
+0 0 30px #00d4ff,
+
+0 0 60px #8a2be2;
+
+}
+
+.card h3{
+
+margin:18px 0;
+
+font-size:1.5rem;
+
+color:#fff;
+
+}
+
+.card p{
+
+line-height:1.8;
+
+color:#d9d9d9;
+
+}
+
+/* Letter */
+
+.letterBox{
+
+max-width:950px;
+
+}
+
+.letterBox h1{
+
+font-family:'Great Vibes',cursive;
+
+font-size:3.5rem;
+
+margin-bottom:30px;
+
+color:#ffd5f8;
+
+}
+
+#birthdayMessage{
+
+font-size:1.18rem;
+
+line-height:2.1;
+
+color:#ececec;
+
+}
+
+/* Quote */
+
+.quoteBox{
+
+max-width:800px;
+
+}
+
+.quoteBox h2{
+
+font-size:2.3rem;
+
+margin:20px 0;
+
+}
+
+.quote{
+
+font-size:1.35rem;
+
+line-height:2.2;
+
+font-style:italic;
+
+color:#f3f3f3;
+
+}
+
+/* Ending */
+
+.endingBox{
+
+max-width:900px;
+
+}
+
+.endingTitle{
+
+font-family:'Great Vibes',cursive;
+
+font-size:4rem;
+
+line-height:1.4;
+
+margin-bottom:35px;
+
+}
+
+.endingTitle span{
+
+color:#ffb3ff;
+
+text-shadow:
+
+0 0 20px #ff66ff,
+
+0 0 50px cyan;
+
+}
+
+.endingMessage{
+
+font-size:1.25rem;
+
+line-height:2.1;
+
+color:#ededed;
+
+}
+
+/* Floating Hearts */
+
+#heartContainer{
+
+position:fixed;
+
+left:0;
+
+top:0;
+
+width:100%;
+
+height:100%;
+
+pointer-events:none;
+
+overflow:hidden;
+
+z-index:999;
+
+}
+
+.heart{
+
+position:absolute;
+
+font-size:20px;
+
+animation:heartFloat linear forwards;
+
+}
+
+@keyframes heartFloat{
+
+0%{
+
+transform:translateY(0) scale(.5);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-110vh) scale(1.8);
+
+opacity:0;
+
+}
+
+}
+
+/* Particle Container */
+
+#particleContainer{
+
+position:fixed;
+
+left:0;
+
+top:0;
+
+width:100%;
+
+height:100%;
+
+pointer-events:none;
+
+overflow:hidden;
+
+z-index:5;
+
+}
+
+.particle{
+
+position:absolute;
+
+width:5px;
+
+height:5px;
+
+border-radius:50%;
+
+background:white;
+
+opacity:.7;
+
+animation:particleMove linear infinite;
+
+}
+
+@keyframes particleMove{
+
+from{
+
+transform:translateY(100vh);
+
+}
+
+to{
+
+transform:translateY(-120vh);
+
+}
+
+}
+
+/* Fireworks */
+
+#fireworksCanvas{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+pointer-events:none;
+
+z-index:998;
+
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#050816;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:linear-gradient(#7b2cff,#00cfff);
+
+border-radius:20px;
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.title{
+
+font-size:2.2rem;
+
+}
+
+.birthdayTitle{
+
+font-size:2.8rem;
+
+}
+
+.nameGlow{
+
+font-size:3.5rem;
+
+}
+
+.glass{
+
+padding:30px;
+
+}
+
+.note,
+
+.typing,
+
+#birthdayMessage,
+
+.quote,
+
+.endingMessage{
+
+font-size:1rem;
+
+line-height:1.9;
+
+}
+
+.endingTitle{
+
+font-size:2.8rem;
+
+}
+
+button{
+
+width:100%;
+
+}
+
+.cards{
+
+grid-template-columns:1fr;
+
+}
+
+}
+/* ==========================================
+   style.css (Part 3 - Premium Effects)
+========================================== */
+
+/* Floating Balloons */
+
+.balloon{
+    position:fixed;
+    bottom:-150px;
+    width:70px;
+    height:90px;
+    border-radius:50%;
+    opacity:.85;
+    animation:balloonFloat linear infinite;
+    z-index:2;
+    filter:drop-shadow(0 0 15px rgba(255,255,255,.35));
+}
+
+.balloon::before{
+    content:"";
+    position:absolute;
+    width:2px;
+    height:70px;
+    background:rgba(255,255,255,.4);
+    left:50%;
+    top:90px;
+}
+
+.balloon.pink{
+    background:linear-gradient(#ff7bd5,#ff3ea5);
+}
+
+.balloon.blue{
+    background:linear-gradient(#67d8ff,#1495ff);
+}
+
+.balloon.purple{
+    background:linear-gradient(#b06cff,#6e3cff);
+}
+
+@keyframes balloonFloat{
+
+0%{
+transform:translateY(0) translateX(0);
+}
+
+100%{
+transform:translateY(-130vh) translateX(40px);
+}
+
+}
+
+/* Cursor Glow */
+
+.cursor-glow{
+
+position:fixed;
+
+width:25px;
+
+height:25px;
+
+border-radius:50%;
+
+background:rgba(255,255,255,.25);
+
+box-shadow:
+
+0 0 25px #7b2cff,
+
+0 0 50px #00cfff;
+
+pointer-events:none;
+
+transform:translate(-50%,-50%);
+
+z-index:9999;
+
+transition:transform .05s linear;
+
+}
+
+/* Premium Button Shine */
+
+button{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+button::before{
+
+content:"";
+
+position:absolute;
+
+left:-120%;
+
+top:0;
+
+width:60%;
+
+height:100%;
+
+background:rgba(255,255,255,.35);
+
+transform:skewX(-25deg);
+
+transition:.7s;
+
+}
+
+button:hover::before{
+
+left:140%;
+
+}
+
+/* Floating Glow Circles */
+
+.glowCircle{
+
+position:fixed;
+
+border-radius:50%;
+
+filter:blur(80px);
+
+opacity:.18;
+
+animation:circleMove 18s ease-in-out infinite alternate;
+
+z-index:-2;
+
+}
+
+.glow1{
+
+width:260px;
+
+height:260px;
+
+background:#8a2be2;
+
+left:5%;
+
+top:10%;
+
+}
+
+.glow2{
+
+width:340px;
+
+height:340px;
+
+background:#00cfff;
+
+right:8%;
+
+bottom:12%;
+
+animation-delay:5s;
+
+}
+
+.glow3{
+
+width:280px;
+
+height:280px;
+
+background:#ff4fd8;
+
+left:45%;
+
+bottom:5%;
+
+animation-delay:10s;
+
+}
+
+@keyframes circleMove{
+
+0%{
+
+transform:translate(0,0) scale(1);
+
+}
+
+100%{
+
+transform:translate(80px,-50px) scale(1.2);
+
+}
+
+}
+
+/* Fade Animations */
+
+.fadeIn{
+
+animation:fadeIn 1s ease forwards;
+
+}
+
+.fadeOut{
+
+animation:fadeOut .8s ease forwards;
+
+}
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+@keyframes fadeOut{
+
+from{
+
+opacity:1;
+
+}
+
+to{
+
+opacity:0;
+
+}
+
+}
+
+/* Beautiful Text Selection */
+
+::selection{
+
+background:#b74dff;
+
+color:white;
+
+}
+
+/* Footer Glow */
+
+footer{
+
+padding:25px;
+
+text-align:center;
+
+color:#d7d7d7;
+
+font-size:.95rem;
+
+text-shadow:0 0 12px #7b2cff;
+
+}
+
+/* Continuous Star Sparkle */
+
+.starSpark{
+
+position:fixed;
+
+width:3px;
+
+height:3px;
+
+background:white;
+
+border-radius:50%;
+
+box-shadow:
+
+0 0 8px white,
+
+0 0 15px cyan;
+
+animation:sparkle 2s infinite alternate;
+
+}
+
+@keyframes sparkle{
+
+0%{
+
+opacity:.2;
+
+transform:scale(.8);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:scale(2);
+
+}
+
+}
+
+/* Glass Hover */
+
+.glass:hover{
+
+transform:translateY(-5px);
+
+transition:.4s;
+
+box-shadow:
+
+0 0 50px rgba(0,200,255,.35),
+
+0 0 100px rgba(153,0,255,.25);
+
+}
+
+/* End of CSS */
