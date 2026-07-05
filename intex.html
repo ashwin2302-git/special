@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Anjali ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+</head>
+
+<body>
+
+<div id="stars"></div>
+
+<div id="stars2"></div>
+
+<div id="stars3"></div>
+
+<div id="shooting-star"></div>
+
+<audio id="bgMusic" loop>
+    <source src="music/birthday.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Loading Screen -->
+
+<section id="loadingScreen">
+
+<div class="loaderBox">
+
+<h1>Preparing Something Special...</h1>
+
+<div class="loader">
+
+<div class="progress"></div>
+
+</div>
+
+<p id="loadingText">Loading Memories...</p>
+
+<button id="enterBtn">
+
+Enter ✨
+
+</button>
+
+</div>
+
+</section>
+
+<!-- Intro -->
+
+<section id="introSection" class="hidden">
+
+<div class="glass">
+
+<h1 class="title">
+
+💌 A Little Note
+
+</h1>
+
+<p class="note">
+
+Aaj tumhara birthday hai, aur shayad main ye sab ek simple Happy Birthday message bhej kar bhi khatam kar sakta tha.
+
+<br><br>
+
+Lekin mujhe laga ki kuch cheezein sirf words mein nahi kahi ja sakti.
+
+<br><br>
+
+Isliye maine tumhare liye kuch chhota sa surprise prepare kiya hai.
+
+<br><br>
+
+Bas ek request hai...
+
+<br><br>
+
+<strong>Iss surprise ko dekhte waqt ek baar smile zaroor karna 😊</strong>
+
+</p>
+
+<button id="openSurprise">
+
+Open My Surprise ❤️
+
+</button>
+
+</div>
+
+</section>
+
+<!-- Birthday -->
+
+<section id="birthdaySection" class="hidden">
+
+<h2 class="birthdayTitle">
+
+🎂 Happy Birthday 🎂
+
+</h2>
+
+<h1 class="nameGlow">
+
+Anjali
+
+</h1>
+
+<p class="typing" id="typingText"></p>
+
+<button id="continueBtn">
+
+Continue 🌌
+
+</button>
+
+</section>
+
+<!-- Reasons -->
+
+<section id="reasonSection" class="hidden">
+
+<h1>
+
+Why You're Amazing ✨
+
+</h1>
+
+<div class="cards">
+
+<div class="card">
+
+💖
+
+<h3>Kind</h3>
+
+<p>
+
+Your kindness makes people feel comfortable.
+
+</p>
+
+</div>
+
+<div class="card">
+
+🌸
+
+<h3>Helpful</h3>
+
+<p>
+
+You're always ready to help whenever someone needs you.
+
+</p>
+
+</div>
+
+<div class="card">
+
+✨
+
+<h3>Positive</h3>
+
+<p>
+
+You spread positive energy wherever you go.
+
+</p>
+
+</div>
+
+<div class="card">
+
+🌙
+
+<h3>Inspiring</h3>
+
+<p>
+
+Keep being yourself because the world needs more people like you.
+
+</p>
+
+</div>
+
+</div>
+
+<button id="nextLetter">
+
+Read My Message ❤️
+
+</button>
+
+</section> 
+<!-- Birthday Letter -->
+
+<section id="letterSection" class="hidden">
+
+<div class="glass letterBox">
+
+<h1>💌 A Message For You</h1>
+
+<p id="birthdayMessage">
+
+Happy Birthday Anjali ❤️
+
+<br><br>
+
+On your special day, I just wanted to take a moment to wish you happiness, success, and all the wonderful things life has to offer.
+
+<br><br>
+
+I truly appreciate your kindness and the way you're always willing to help me whenever I need it.
+
+Your support and positive attitude mean a lot more than you know.
+
+<br><br>
+
+You have a way of making people feel comfortable and bringing good energy wherever you go.
+
+Keep being you.
+
+The world needs more people like you.
+
+<br><br>
+
+May this year bring you endless opportunities, good health, and beautiful moments that stay with you forever.
+
+<br><br>
+
+Enjoy your day to the fullest and make lots of amazing memories!
+
+<br><br>
+
+Wishing you a very Happy Birthday once again! 🎂❤️
+
+</p>
+
+<button id="skyBtn">
+
+Look At The Sky 🌌
+
+</button>
+
+</div>
+
+</section>
+
+<!-- Galaxy Quote -->
+
+<section id="skySection" class="hidden">
+
+<div class="glass quoteBox">
+
+<h1>🌙</h1>
+
+<h2>A Small Thought...</h2>
+
+<p class="quote">
+
+Some people become memories...
+
+<br><br>
+
+Some become lessons...
+
+<br><br>
+
+And a few become reasons to smile.
+
+😊❤️
+
+</p>
+
+<button id="finalBtn">
+
+One Last Surprise 🎁
+
+</button>
+
+</div>
+
+</section>
+
+<!-- Final Surprise -->
+
+<section id="finalSection" class="hidden">
+
+<div class="glass endingBox">
+
+<h1 class="endingTitle">
+
+🎂 Once Again...
+
+<br>
+
+Happy Birthday,
+
+<span>Anjali</span>
+
+🎂
+
+</h1>
+
+<p class="endingMessage">
+
+Out of all the birthdays you'll celebrate...
+
+<br><br>
+
+I hope you'll remember that someone spent time,
+
+effort and heart trying to make this day
+
+a little more special for you ❤️
+
+<br><br>
+
+You are appreciated.
+
+<br>
+
+You are important.
+
+<br>
+
+And today is all about you. 🌷
+
+<br><br>
+
+Made with ❤️ especially for Anjali.
+
+</p>
+
+<button id="restartBtn">
+
+🏠 Experience Again
+
+</button>
+
+</div>
+
+</section>
+
+<!-- Floating Hearts -->
+
+<div id="heartContainer"></div>
+
+<!-- Floating Particles -->
+
+<div id="particleContainer"></div>
+
+<!-- Fireworks Canvas -->
+
+<canvas id="fireworksCanvas"></canvas>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
